@@ -1,0 +1,133 @@
+/* ส่วนหัวของหน้า (Page Header) - ไม่มีการแก้ไข */
+.page-header {
+  background-color: #0b2545; /* สีน้ำเงินเข้มตามธีมหลัก */
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 5px solid #ff7b00; /* ขีดเส้นใต้ด้วยสีส้มเอกลักษณ์ */
+}
+
+.page-header h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.page-header p {
+  font-size: 16px;
+  color: #cbd5e1;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* พื้นหลังส่วนสมาชิก - ไม่มีการแก้ไข */
+.team-section {
+  padding: 80px 0;
+}
+
+/* กริดสำหรับจัดเรียงการ์ดสมาชิก - ไม่มีการแก้ไข */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* 1. อัปเดต .team-card โดยเพิ่มโค้ดป้องกันภาพล้น (Safari Fix) */
+.team-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  border: 1px solid #eee;
+
+  /* เพิ่ม 2 บรรทัดนี้เพื่อบังคับไม่ให้รูปล้นกรอบมุมโค้งในทุกเบราว์เซอร์ */
+  isolation: isolate;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ส่วนรูปภาพสมาชิก */
+.team-img {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  position: relative;
+  background-color: #e2e8f0;
+  /* บังคับมุมโค้งด้านบน 8px ให้เท่ากับตัวการ์ด */
+  border-radius: 8px 8px 0 0;
+
+  /* โค้ดป้องกันบั๊กภาพทะลุกรอบใน Chrome/Safari */
+  backface-visibility: hidden;
+  transform: translate3d(0, 0, 0);
+}
+
+.team-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  /* บังคับตัวรูปภาพเองให้มีมุมโค้งด้วย */
+  border-radius: 8px 8px 0 0;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-img img {
+  transform: scale(1.1); /* ซูมรูปเมื่อเอาเมาส์ชี้ */
+}
+
+/* 3. อัปเดต .team-img img โดยเพิ่ม display: block */
+.team-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block; /* แก้ปัญหาช่องว่างปริศนาใต้รูปภาพ */
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-img img {
+  transform: scale(1.1); /* ซูมรูปเมื่อชี้ */
+}
+
+/* ส่วนข้อมูลสมาชิก - ไม่มีการแก้ไข */
+.team-info {
+  padding: 25px 20px;
+  text-align: center;
+}
+
+.team-info h3 {
+  color: #0b2545;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.team-info .role {
+  display: block;
+  color: #ff7b00;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.team-info .role i {
+  margin-right: 5px;
+}
+
+.team-info p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+
+/* Responsive ปรับเปลี่ยนเมื่อดูบนมือถือ - ไม่มีการแก้ไข */
+@media (max-width: 768px) {
+  .team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+}

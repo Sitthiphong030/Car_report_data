@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Power BI | หน้าหลัก</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/member.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <div class="logo">
+          <h1><i class="fas fa-car-side"></i>CAR <span>SALE</span></h1>
+        </div>
+        <nav class="navbar">
+          <ul>
+            <li><a href="index.html" class="active">หน้าแรก</a></li>
+            <li><a href="members.html">สมาชิกกลุ่ม</a></li>
+            <li><a href="powerbi.html">Power BI</a></li>
+            <li><a href="tableau.html">Tableau</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <iframe
+      title="ระบบวิเคราะห์ข้อมูลการขายรถยนต์-RoleplayWH"
+      width="100%"
+      height="600px"
+      src="https://app.powerbi.com/view?r=eyJrIjoiMjk4ZjVjZDktYzhjOS00NGZmLTliMWItYTU3OGY4ZjYwOGIxIiwidCI6IjczM2UyY2UwLWNlMjgtNGRmYS04YWY2LWFkNTdiMzcwOTBjZSIsImMiOjEwfQ%3D%3D"
+      frameborder="0"
+      allowfullscreen="true"
+    ></iframe>
+    <div class="button-container">
+      <a
+        class="powerbi"
+        href="https://app.powerbi.com/view?r=eyJrIjoiMjk4ZjVjZDktYzhjOS00NGZmLTliMWItYTU3OGY4ZjYwOGIxIiwidCI6IjczM2UyY2UwLWNlMjgtNGRmYS04YWY2LWFkNTdiMzcwOTBjZSIsImMiOjEwfQ%3D%3D&fbclid=IwY2xjawR_0xhleHRuA2FlbQIxMABicmlkETFIU2xBbldXT3VpblBjTGV4c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHiCixXb5C8AVnTkqXtFYvIq4gZGolm5ySRhrj_GGLyNSGtlgNkD5woVOtvY-_aem_7AzS2p-T4RGGFMVxGtg1Ug"
+        target="_blank"
+      >
+        Link Power BI
+      </a>
+    </div>
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; 2026 BIS3R1 |
+          จัดทำเพื่อแนะนำการพัฒนาระบบอัจฉริยะทางธุรกิจเพื่อวิเคราะห์ข้อมูลยอดขายรถยนต์และแนวคิดการทำงานของทีม
+        </p>
+      </div>
+    </footer>
+    <style>
+      /* จัดปุ่มให้อยู่กึ่งกลาง */
+      .button-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 40px 0; /* เว้นระยะห่างด้านบนและล่าง 40px */
+      }
+
+      /* ตกแต่งปุ่มให้ดูสวยงามและทันสมัย */
+      .powerbi {
+        background: linear-gradient(
+          135deg,
+          #f2c811,
+          #d9b310
+        ); /* ไล่สีเหลืองสไตล์ Power BI */
+        color: #111111; /* สีตัวอักษรเข้มให้ตัดกับพื้นหลัง */
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none; /* เอาเส้นใต้ลิงก์ออก */
+        padding: 12px 35px; /* ขนาดความกว้าง-สูงของปุ่ม */
+        border-radius: 30px; /* ทำให้มุมปุ่มโค้งมน */
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* เพิ่มเงาให้ปุ่มดูมีมิติ */
+        transition: all 0.3s ease; /* ทำให้เอฟเฟกต์ดูลื่นไหล */
+        display: inline-block;
+      }
+
+      /* เอฟเฟกต์เวลาเอาเมาส์ไปชี้ที่ปุ่ม (Hover) */
+      .powerbi:hover {
+        background: linear-gradient(
+          135deg,
+          #d9b310,
+          #c2a00e
+        ); /* สีเข้มขึ้นเล็กน้อย */
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25); /* เงากระจายตัวมากขึ้น */
+        transform: translateY(-3px); /* ทำให้ปุ่มเด้งลอยขึ้นมานิดนึง */
+      }
+
+      /* เอฟเฟกต์เวลาคลิกปุ่ม (Active) */
+      .powerbi:active {
+        transform: translateY(1px); /* ปุ่มยุบลงไปเมื่อกด */
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      }
+    </style>
+  </body>
+</html>
